@@ -21,7 +21,7 @@
 title: Taylor Chen
 # tagline 只用于首页 <title>（jekyll-seo-tag 优先取 tagline，其次才是 description），
 # 这样标题保持精简，description 仍完整用于 <meta name="description">
-tagline: AI Agent 工程、MySQL/Go/Nginx 性能排查实战
+tagline: Agent 工程实践 · 多 Agent 协作
 email: cherrycmd@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   AI 时代一线工程师的实践与思考。
